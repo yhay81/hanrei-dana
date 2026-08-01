@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">判例棚</title>
+  <desc id="desc">事件番号が記された判例カードを棚から引き、裁判所の原文PDFへ進む索引</desc>
+  <rect width="1200" height="630" fill="#e9e4d7"/>
+  <rect x="44" y="42" width="1112" height="546" fill="none" stroke="#999383" stroke-width="2"/>
+  <path d="M44 545h1112v43H44z" fill="#334c43"/>
+  <g transform="translate(90 96)">
+    <rect x="35" y="24" width="420" height="382" fill="#53645a" stroke="#334c43" stroke-width="18"/>
+    <g transform="translate(46 0) rotate(-4 150 170)">
+      <rect x="0" y="0" width="252" height="314" fill="#fffdf7" stroke="#999383" stroke-width="3"/>
+      <rect x="0" y="0" width="92" height="38" fill="#a84232"/>
+      <text x="46" y="26" text-anchor="middle" font-size="17" font-family="sans-serif" font-weight="700" fill="#fffdf7">下級裁</text>
+      <text x="24" y="84" font-size="22" font-family="monospace" font-weight="700" fill="#7f2e23">令和6(ワ)14955</text>
+      <text x="24" y="126" font-size="24" font-family="serif" font-weight="700" fill="#252a2a">著作権侵害差止等</text>
+      <text x="24" y="160" font-size="24" font-family="serif" font-weight="700" fill="#252a2a">請求事件</text>
+      <path d="M24 198h200M24 224h164M24 250h185" stroke="#c9c3b4" stroke-width="4"/>
+      <text x="24" y="286" font-size="17" font-family="sans-serif" fill="#6d716c">東京地方裁判所</text>
+    </g>
+    <g transform="translate(218 38) rotate(5 130 170)">
+      <rect x="0" y="0" width="252" height="314" fill="#f8f4e9" stroke="#999383" stroke-width="3"/>
+      <rect x="0" y="0" width="92" height="38" fill="#334c43"/>
+      <text x="46" y="26" text-anchor="middle" font-size="17" font-family="sans-serif" font-weight="700" fill="#fffdf7">知的財産</text>
+      <text x="24" y="84" font-size="22" font-family="monospace" font-weight="700" fill="#7f2e23">令和8(ネ)10014</text>
+      <text x="24" y="128" font-size="24" font-family="serif" font-weight="700" fill="#252a2a">損害賠償請求</text>
+      <text x="24" y="162" font-size="24" font-family="serif" font-weight="700" fill="#252a2a">控訴事件</text>
+      <path d="M24 198h200M24 224h176M24 250h190" stroke="#c9c3b4" stroke-width="4"/>
+      <circle cx="206" cy="274" r="25" fill="none" stroke="#a84232" stroke-width="4"/>
+      <text x="206" y="281" text-anchor="middle" font-size="14" font-family="serif" font-weight="700" fill="#a84232">原文</text>
+    </g>
+    <path d="M0 318h492v134H0z" fill="#43554b" stroke="#334c43" stroke-width="18"/>
+    <rect x="166" y="354" width="160" height="38" rx="3" fill="#c4a568" stroke="#866b39" stroke-width="6"/>
+    <path d="M190 373h112" stroke="#70572d" stroke-width="4"/>
+  </g>
+  <g transform="translate(650 128)">
+    <rect x="0" y="0" width="86" height="86" fill="none" stroke="#a84232" stroke-width="3" transform="rotate(-3 43 43)"/>
+    <text x="43" y="57" text-anchor="middle" font-size="43" font-family="serif" font-weight="700" fill="#a84232">判</text>
+    <text x="108" y="55" font-size="39" font-family="serif" font-weight="700" letter-spacing="9" fill="#252a2a">例棚</text>
+    <path d="M0 112h410" stroke="#999383" stroke-width="2"/>
+    <text x="0" y="158" font-size="25" font-family="sans-serif" font-weight="700" letter-spacing="4" fill="#334c43">事件番号から、原文へ。</text>
+    <g transform="translate(0 205)">
+      <rect x="0" y="0" width="410" height="122" fill="#fffdf7" stroke="#c9c3b4" stroke-width="2"/>
+      <text x="25" y="36" font-size="15" font-family="sans-serif" font-weight="700" fill="#6d716c">事件番号・事件名・裁判所・分類</text>
+      <path d="M25 65h315" stroke="#252a2a" stroke-width="3"/>
+      <circle cx="369" cy="63" r="15" fill="none" stroke="#a84232" stroke-width="3"/>
+      <path d="M380 74l12 12" stroke="#a84232" stroke-width="3"/>
+      <text x="25" y="101" font-size="14" font-family="sans-serif" fill="#6d716c">1,457件 · 2025.01—2026.08.01</text>
+    </g>
+  </g>
+  <text x="90" y="575" font-size="15" font-family="sans-serif" letter-spacing="2" fill="#e9e4d7">裁判所公開情報から作成した非公式索引</text>
+</svg>

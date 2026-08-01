@@ -1,0 +1,1114 @@
+:root {
+  color-scheme: light;
+  --paper: #f3efe5;
+  --paper-deep: #e9e4d7;
+  --sheet: #fffdf7;
+  --ink: #252a2a;
+  --muted: #6d716c;
+  --line: #c9c3b4;
+  --line-dark: #999383;
+  --vermilion: #a84232;
+  --vermilion-dark: #7f2e23;
+  --green: #334c43;
+  --green-soft: #dce4dd;
+  --brass: #a58345;
+  --shadow: 0 16px 40px rgb(45 41 32 / 11%);
+  font-family: "Yu Gothic UI", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper-deep);
+  color: var(--ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background-color: var(--paper);
+  line-height: 1.7;
+}
+
+button,
+input,
+select {
+  color: inherit;
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: var(--green);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid rgb(168 66 50 / 35%);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  left: 1rem;
+  padding: 0.6rem 0.9rem;
+  position: fixed;
+  top: -5rem;
+  z-index: 20;
+  background: var(--ink);
+  color: white;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.site-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  max-width: 1240px;
+  min-height: 68px;
+  padding: 0.8rem clamp(1rem, 4vw, 3rem);
+}
+
+.wordmark {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.55rem;
+  color: var(--ink);
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-decoration: none;
+}
+
+.wordmark-mark {
+  align-items: center;
+  display: inline-flex;
+  height: 34px;
+  justify-content: center;
+  width: 34px;
+  border: 1px solid var(--vermilion);
+  color: var(--vermilion);
+  font-size: 1rem;
+  letter-spacing: 0;
+  transform: rotate(-2deg);
+}
+
+.site-header nav {
+  display: flex;
+  gap: clamp(0.8rem, 3vw, 1.8rem);
+}
+
+.site-header nav a {
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-header nav a:hover {
+  color: var(--vermilion);
+}
+
+.desk {
+  margin: 0 auto;
+  max-width: 1240px;
+  padding: 0 clamp(1rem, 4vw, 3rem) 5rem;
+}
+
+.search-desk {
+  align-items: center;
+  display: grid;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  grid-template-columns: minmax(190px, 0.7fr) minmax(220px, 0.7fr) minmax(330px, 1.4fr);
+  min-height: 330px;
+  overflow: hidden;
+  padding: clamp(1.4rem, 4vw, 3.5rem);
+  position: relative;
+  background: #e4dfd1;
+  border: 1px solid var(--line-dark);
+  box-shadow: var(--shadow);
+}
+
+.search-desk::before,
+.search-desk::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+}
+
+.search-desk::before {
+  inset: 14px;
+  border: 1px solid rgb(65 64 58 / 14%);
+}
+
+.search-desk::after {
+  height: 5px;
+  inset: auto 0 0;
+  background: var(--green);
+}
+
+.desk-intro,
+.search-form,
+.docket-glyph {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--vermilion);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.desk-intro h1,
+.content-heading h1,
+.case-sheet h1,
+.not-found h1 {
+  margin: 0;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(1.7rem, 3vw, 2.15rem);
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+}
+
+.coverage-seal {
+  display: grid;
+  gap: 0.25rem;
+  margin-top: 1.6rem;
+  max-width: 210px;
+  padding-left: 0.85rem;
+  border-left: 3px solid var(--vermilion);
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
+.seal-count {
+  color: var(--ink);
+  font-family: Georgia, "Yu Mincho", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.docket-glyph {
+  height: 210px;
+  margin: 0 auto;
+  width: 220px;
+}
+
+.drawer-back {
+  inset: 18px 4px 21px;
+  position: absolute;
+  background: #5a655d;
+  border: 7px solid #425047;
+  box-shadow: 8px 10px 0 rgb(45 46 41 / 14%);
+}
+
+.docket-card {
+  height: 130px;
+  padding: 1rem 0.9rem;
+  position: absolute;
+  width: 124px;
+  background: var(--sheet);
+  border: 1px solid var(--line-dark);
+  box-shadow: 4px 5px 0 rgb(45 46 41 / 10%);
+}
+
+.docket-card i,
+.docket-card b {
+  display: block;
+  font-style: normal;
+}
+
+.docket-card i {
+  color: var(--vermilion);
+  font-family: "Yu Mincho", serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+}
+
+.docket-card b {
+  margin: 0.55rem 0 0.8rem;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+}
+
+.docket-card span {
+  display: block;
+  height: 1px;
+  margin: 0.45rem 0;
+  width: 90%;
+  background: var(--line);
+}
+
+.card-a {
+  left: 12px;
+  top: 8px;
+  transform: rotate(-5deg);
+}
+
+.card-b {
+  right: 9px;
+  top: 27px;
+  transform: rotate(4deg);
+}
+
+.drawer-front {
+  bottom: 0;
+  height: 72px;
+  left: 0;
+  position: absolute;
+  right: 0;
+  background: #4a5b51;
+  border: 7px solid #3e4b44;
+  box-shadow: 0 6px 0 rgb(45 46 41 / 13%);
+}
+
+.drawer-front span {
+  height: 15px;
+  left: 50%;
+  position: absolute;
+  top: 22px;
+  transform: translateX(-50%);
+  width: 64px;
+  background: #c4a568;
+  border: 3px solid #866b39;
+  border-radius: 2px;
+}
+
+.search-form {
+  padding: clamp(1.2rem, 3vw, 2rem);
+  background: rgb(255 253 247 / 78%);
+  border: 1px solid var(--line);
+  box-shadow: 6px 7px 0 rgb(52 55 49 / 8%);
+}
+
+.search-form > label {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.search-slot {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border-bottom: 2px solid var(--ink);
+}
+
+.search-slot input {
+  min-width: 0;
+  padding: 0.8rem 0.2rem;
+  background: transparent;
+  border: 0;
+  font-size: 0.95rem;
+}
+
+.search-slot input:focus {
+  outline: 0;
+}
+
+.search-slot button {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.55rem;
+  padding: 0.6rem 0.2rem 0.6rem 0.8rem;
+  background: transparent;
+  border: 0;
+  color: var(--vermilion-dark);
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.search-slot button i {
+  height: 17px;
+  width: 17px;
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+  position: relative;
+}
+
+.search-slot button i::after {
+  bottom: -5px;
+  content: "";
+  height: 6px;
+  position: absolute;
+  right: -3px;
+  transform: rotate(-42deg);
+  width: 2px;
+  background: currentcolor;
+}
+
+.filter-row {
+  display: grid;
+  gap: 0.7rem;
+  grid-template-columns: 0.7fr 1.3fr;
+  margin-top: 1rem;
+}
+
+.filter-row label {
+  display: grid;
+  gap: 0.25rem;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.filter-row select {
+  max-width: 100%;
+  padding: 0.55rem 1.8rem 0.55rem 0.65rem;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  border-radius: 0;
+  font-size: 0.8rem;
+}
+
+.search-status {
+  min-height: 1.4em;
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.73rem;
+}
+
+.search-form.is-searching .search-slot button {
+  opacity: 0.55;
+}
+
+.scope-strip {
+  align-items: center;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: auto 1fr auto;
+  margin: 1rem 0 2.5rem;
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.scope-strip > span {
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--vermilion);
+  color: var(--vermilion);
+  font-size: 0.67rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  transform: rotate(-1deg);
+}
+
+.scope-strip p {
+  margin: 0;
+}
+
+.scope-strip a {
+  font-weight: 700;
+}
+
+.result-layout {
+  align-items: start;
+  display: grid;
+  gap: clamp(1.3rem, 3vw, 2.5rem);
+  grid-template-columns: minmax(0, 1fr) minmax(245px, 0.32fr);
+}
+
+.section-heading {
+  align-items: baseline;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: 0 0.2rem;
+}
+
+.section-heading h2,
+.saved-shelf h2 {
+  margin: 0;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+}
+
+.section-heading span {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.case-grid {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.case-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 244px;
+  overflow: hidden;
+  padding: 1.25rem 1.25rem 1rem;
+  position: relative;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  box-shadow: 3px 4px 0 rgb(45 41 32 / 6%);
+}
+
+.case-card::after {
+  bottom: 0;
+  content: "";
+  height: 4px;
+  left: 0;
+  position: absolute;
+  width: 28%;
+  background: var(--green);
+}
+
+.case-tab {
+  align-self: flex-start;
+  margin: -1.25rem 0 1rem -1.25rem;
+  max-width: 72%;
+  padding: 0.38rem 0.85rem;
+  background: var(--green);
+  color: white;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.case-date {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.69rem;
+}
+
+.case-number {
+  margin: 0.8rem 0 0.2rem;
+  color: var(--vermilion-dark);
+  font-family: Consolas, "Yu Gothic UI", sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.case-card h2 {
+  margin: 0;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.attribute-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.8rem 0;
+}
+
+.attribute-row span {
+  padding: 0.2rem 0.45rem;
+  background: var(--paper-deep);
+  color: var(--muted);
+  font-size: 0.65rem;
+}
+
+.case-actions {
+  align-items: center;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--paper-deep);
+}
+
+.case-actions a,
+.case-actions button,
+.secondary-actions button,
+.text-button {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.case-actions a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+.case-actions button,
+.secondary-actions button {
+  padding: 0.38rem 0.65rem;
+  border: 1px solid var(--line-dark);
+  color: var(--muted);
+}
+
+.case-actions button.is-saved,
+.secondary-actions button.is-saved {
+  background: var(--green-soft);
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.saved-shelf {
+  overflow: hidden;
+  position: sticky;
+  top: 1rem;
+  background: #ded8c9;
+  border: 1px solid var(--line-dark);
+  box-shadow: 5px 6px 0 rgb(45 41 32 / 8%);
+}
+
+.shelf-label {
+  align-items: center;
+  display: grid;
+  gap: 0.65rem;
+  grid-template-columns: auto 1fr auto;
+  padding: 1rem;
+  background: var(--green);
+  color: white;
+}
+
+.shelf-label > span {
+  height: 17px;
+  width: 28px;
+  border: 2px solid #ceb16e;
+  border-radius: 2px;
+}
+
+.shelf-label h2 {
+  color: white;
+  font-size: 0.93rem;
+}
+
+.shelf-label b {
+  align-items: center;
+  display: inline-flex;
+  height: 25px;
+  justify-content: center;
+  min-width: 25px;
+  border: 1px solid rgb(255 255 255 / 50%);
+  border-radius: 50%;
+  font-size: 0.72rem;
+}
+
+.saved-stack {
+  display: grid;
+  gap: 0.55rem;
+  max-height: min(61vh, 620px);
+  overflow: auto;
+  padding: 0.8rem;
+}
+
+.empty-shelf {
+  margin: 0;
+  padding: 1rem 0.45rem 1.4rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.saved-case {
+  align-items: center;
+  display: grid;
+  gap: 0.5rem;
+  grid-template-columns: 1fr auto;
+  padding: 0.65rem 0.65rem 0.65rem 0.8rem;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  box-shadow: 2px 2px 0 rgb(45 41 32 / 7%);
+}
+
+.saved-case-link {
+  display: grid;
+  min-width: 0;
+  text-decoration: none;
+}
+
+.saved-case-meta,
+.saved-case-number {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.62rem;
+}
+
+.saved-case strong {
+  overflow: hidden;
+  color: var(--ink);
+  font-family: "Yu Mincho", serif;
+  font-size: 0.78rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.saved-remove {
+  padding: 0.25rem;
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 0.64rem;
+}
+
+.text-button {
+  margin: 0 1rem 1rem;
+  padding: 0;
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+.no-results {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  grid-column: 1 / -1;
+  justify-content: center;
+  min-height: 280px;
+  padding: 2rem;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  text-align: center;
+}
+
+.no-results-mark {
+  align-items: center;
+  display: inline-flex;
+  height: 52px;
+  justify-content: center;
+  width: 52px;
+  border: 1px solid var(--vermilion);
+  color: var(--vermilion);
+  font-family: "Yu Mincho", serif;
+  transform: rotate(-3deg);
+}
+
+.no-results h2 {
+  margin: 1rem 0 0.4rem;
+  font-size: 1rem;
+}
+
+.no-results p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.case-page,
+.content-page,
+.not-found {
+  margin: 0 auto;
+  max-width: 980px;
+  min-height: calc(100vh - 150px);
+  padding: 2rem clamp(1rem, 5vw, 3.2rem) 5rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.case-sheet {
+  overflow: hidden;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  position: relative;
+  background: var(--sheet);
+  border: 1px solid var(--line-dark);
+  box-shadow: var(--shadow);
+}
+
+.case-sheet::after {
+  bottom: 0;
+  content: "";
+  height: 6px;
+  left: 0;
+  position: absolute;
+  right: 0;
+  background: var(--green);
+}
+
+.case-sheet-tab {
+  display: inline-block;
+  margin: calc(clamp(1.5rem, 5vw, 3.5rem) * -1) 0 2rem;
+  padding: 0.45rem 1.2rem;
+  background: var(--green);
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.case-sheet header > p {
+  margin: 0 0 0.55rem;
+  color: var(--vermilion-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.case-sheet h1 {
+  max-width: 760px;
+  font-size: clamp(1.45rem, 3.2vw, 2rem);
+}
+
+.docket-grid {
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 2.4rem 0;
+  border-left: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+}
+
+.docket-grid > div {
+  padding: 1rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+}
+
+.docket-grid dt {
+  color: var(--muted);
+  font-size: 0.67rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.docket-grid dd {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.primary-actions,
+.secondary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.primary-actions a {
+  padding: 0.75rem 1.1rem;
+  background: var(--green);
+  border: 1px solid var(--green);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.primary-actions a + a {
+  background: transparent;
+  color: var(--green);
+}
+
+.secondary-actions {
+  margin-top: 0.8rem;
+}
+
+.reading-note {
+  align-items: center;
+  display: grid;
+  gap: 1.2rem;
+  grid-template-columns: auto 1fr;
+  margin-top: 1.2rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--line);
+}
+
+.source-stamp {
+  align-items: center;
+  display: inline-flex;
+  height: 58px;
+  justify-content: center;
+  width: 58px;
+  border: 2px solid var(--vermilion);
+  border-radius: 50%;
+  color: var(--vermilion);
+  font-size: 0.67rem;
+  font-weight: 800;
+  transform: rotate(-5deg);
+}
+
+.reading-note h2,
+.reading-note p {
+  margin: 0;
+}
+
+.reading-note h2 {
+  font-size: 0.88rem;
+}
+
+.reading-note p {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.content-heading {
+  align-items: baseline;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.content-heading span {
+  color: var(--vermilion);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.guide-grid,
+.source-grid,
+.privacy-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.guide-grid section,
+.source-grid section,
+.privacy-grid section {
+  min-height: 190px;
+  padding: 1.3rem;
+  background: var(--sheet);
+  border: 1px solid var(--line);
+}
+
+.guide-grid section > b {
+  align-items: center;
+  display: inline-flex;
+  height: 30px;
+  justify-content: center;
+  width: 30px;
+  border: 1px solid var(--vermilion);
+  color: var(--vermilion);
+  font-family: "Yu Mincho", serif;
+  transform: rotate(-2deg);
+}
+
+.guide-grid h2,
+.source-grid h2,
+.privacy-grid h2 {
+  margin: 0.8rem 0 0.55rem;
+  font-family: "Yu Mincho", serif;
+  font-size: 1rem;
+}
+
+.guide-grid p,
+.source-grid p,
+.privacy-grid p {
+  margin: 0.45rem 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.source-grid a {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.source-ledger {
+  grid-row: span 2;
+}
+
+.source-ledger dl {
+  margin: 1rem 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.source-ledger dl div {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: 0.7fr 1.3fr;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.75rem;
+}
+
+.source-ledger dt {
+  color: var(--muted);
+}
+
+.source-ledger dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.page-cta,
+.not-found > a {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.1rem;
+  background: var(--green);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.not-found {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.not-found .docket-glyph {
+  transform: scale(0.72);
+}
+
+.not-found p {
+  color: var(--muted);
+}
+
+.site-footer {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.5rem;
+  justify-content: center;
+  min-height: 92px;
+  padding: 1.5rem;
+  background: #343f39;
+  color: rgb(255 255 255 / 68%);
+  font-size: 0.7rem;
+}
+
+.site-footer a {
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .search-desk {
+    grid-template-columns: 0.7fr 1fr;
+  }
+
+  .search-form {
+    grid-column: 1 / -1;
+  }
+
+  .result-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .saved-shelf {
+    position: static;
+  }
+
+  .saved-stack {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-height: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .site-header {
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+
+  .site-header nav {
+    gap: 0.75rem;
+  }
+
+  .site-header nav a {
+    font-size: 0.73rem;
+  }
+
+  .search-desk {
+    grid-template-columns: 1fr;
+    padding: 1.25rem;
+  }
+
+  .desk-intro {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+
+  .desk-intro .eyebrow,
+  .desk-intro h1 {
+    grid-column: 1;
+  }
+
+  .coverage-seal {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin: 0;
+    max-width: 150px;
+  }
+
+  .docket-glyph {
+    height: 165px;
+    transform: scale(0.8);
+    transform-origin: center;
+  }
+
+  .search-form {
+    grid-column: auto;
+    padding: 1rem;
+  }
+
+  .scope-strip {
+    align-items: start;
+    grid-template-columns: auto 1fr;
+  }
+
+  .scope-strip a {
+    grid-column: 2;
+  }
+
+  .case-grid,
+  .guide-grid,
+  .source-grid,
+  .privacy-grid,
+  .saved-stack {
+    grid-template-columns: 1fr;
+  }
+
+  .case-card {
+    min-height: 220px;
+  }
+
+  .source-ledger {
+    grid-row: auto;
+  }
+
+  .docket-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reading-note {
+    align-items: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

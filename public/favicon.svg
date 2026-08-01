@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#334c43"/>
+  <rect x="14" y="10" width="36" height="41" fill="#fffdf7" stroke="#c9c3b4" stroke-width="2"/>
+  <path d="M18 18h28M18 25h18M18 42h28" stroke="#999383" stroke-width="2"/>
+  <rect x="9" y="44" width="46" height="12" fill="#a84232"/>
+  <text x="32" y="38" text-anchor="middle" font-size="18" font-family="serif" fill="#252a2a">判</text>
+</svg>
+

@@ -1,0 +1,16 @@
+{
+  "name": "判例棚",
+  "short_name": "判例棚",
+  "description": "事件番号から、裁判所の原文へ進む裁判例索引",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3efe5",
+  "theme_color": "#e9e4d7",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
